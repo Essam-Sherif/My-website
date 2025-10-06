@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SimpleSite — Your Modern Static Website</title>
+  <meta name="description" content="A clean, responsive static site generated for you." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">SimpleSite</a>
+      <nav class="nav" id="nav">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="btn small">Dark</button>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Launch a clean, responsive website — instantly.</h1>
+          <p>Fast, accessible, and easy to host. This static starter includes a hero, features, and a contact form.</p>
+          <p class="cta-row">
+            <a class="btn" href="#contact">Get Started</a>
+            <a class="btn ghost" href="#features">Learn More</a>
+          </p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" class="hero-illustration">
+            <rect width="640" height="360" rx="12" fill="#f3f4f6"></rect>
+            <circle cx="120" cy="100" r="40" fill="#fff"></circle>
+            <rect x="200" y="60" width="360" height="220" rx="10" fill="#fff"></rect>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="container features">
+      <h2>Features</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>Responsive</h3>
+          <p>Looks great on phones, tablets, and desktops.</p>
+        </article>
+        <article class="feature">
+          <h3>Accessible</h3>
+          <p>Semantic HTML and focus styles for keyboard users.</p>
+        </article>
+        <article class="feature">
+          <h3>Fast</h3>
+          <p>Minimal CSS and no dependencies — excellent performance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About this starter</h2>
+      <p>This is a static website starter. Use it as a landing page, portfolio, or small business site. Edit the files, replace text and images, and deploy to GitHub Pages, Netlify, or Vercel.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <form id="contactForm" action="https://formsubmit.co/your@email.com" method="POST">
+        <input type="hidden" name="_captcha" value="false">
+        <label for="name">Name</label>
+        <input id="name" name="name" required />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <div class="row">
+          <button class="btn" type="submit">Send</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+      <p class="small">No backend? Use a service like Formspree or FormSubmit (change the form action).</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 SimpleSite — Built for you. • <a href="#">Privacy</a></p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
